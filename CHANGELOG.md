@@ -1,5 +1,12 @@
 # @pgbeam/crossplane
 
+## 0.6.2
+
+### Patch Changes
+
+- 0596b36: chore(deps): update dependencies to their latest versions
+- 15991b6: fix(crossplane): bump golang.org/x/net to v0.64.0 for GO-2026-7051 and GO-2026-7052
+
 ## 0.6.1
 
 ### Patch Changes
